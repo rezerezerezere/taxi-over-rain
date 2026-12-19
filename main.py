@@ -9,8 +9,10 @@ MAX_CHARS = 280
 
 def load_line() -> str:
     line = (BASE / "line.txt").read_text(encoding="utf-8").strip()
-    assert line and "\n" not in line, "the entry is a single line"
-    assert len(line) <= MAX_CHARS, f"line over {MAX_CHARS} chars"
+    assert line and "\n" not in line, "the umbrella speaks in a single line"
+    assert len(line) <= MAX_CHARS, f"umbrella line over {MAX_CHARS} chars"
+    assert "taxi" in line, "the excuse names where the umbrella went"
+    assert "ribs" in line, "the excuse keeps its umbrella-specific detail"
     return line
 
 
